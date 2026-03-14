@@ -1,0 +1,123 @@
+*{
+			font-family:"Kalam",verdana,tahoma,sans-serif;
+		}
+	
+.kalam-light {
+  font-family: "Kalam", cursive;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.kalam-regular {
+  font-family: "Kalam", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.kalam-bold {
+  font-family: "Kalam", cursive;
+  font-weight: 700;
+  font-style: normal;
+}
+
+		header {
+  background: url(../images/dogsTitle.jpg) center center no-repeat;
+  background-size: cover; /* Keeps it centered and fills the area */
+  height: 195px;
+  border-bottom: 5px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Keep the title centered and auto-resize it to fit */
+header h1 {
+  margin: 0;
+  color: darkblue;
+  text-align: center;
+  white-space: nowrap; 
+  text-shadow:
+    -1px -1px 0 white, /* Top-left */
+    1px -1px 0 white,  /* Top-right */
+    -1px 1px 0 white,  /* Bottom-left */
+    1px 1px 0 white;   /* Bottom-right */
+  font-size: clamp(2rem, 8vw, 6rem); /* Responsively scales with screen width */
+}
+
+		.widgets{
+			display: block;
+			text-align:center;
+			margin-top: 1em;
+			margin-bottom:1em;
+		}
+		
+		button{
+		  display : inline-block;
+		  cursor : pointer;
+  
+		  border-style : solid;
+		  border-width : 1px;
+		  border-radius : 5px;
+		  padding : 10px 30px;
+		  box-shadow : 0 1px 4px rgba(0,0,0,.6);
+		  font-size : 9.5pt;
+		  font-weight : bold;
+		  color : #fff;
+		  text-shadow : 0 1px 3px rgba(0,0,0,.4);
+		  text-decoration : none;
+		}
+		
+		button.green{
+			border-color: black;
+	  		background: darkblue;
+	  		background: linear-gradient(top, #8fc800 0%,#438c00 100%);
+		}
+		
+		button:hover{
+			background: lightblue;
+		}
+		
+		button:active{
+			background: mediumblue;
+			box-shadow : 0 0 6px rgba(0,0,0,.6);
+		}
+		
+		button:focus {outline:0;}
+
+		#status {
+  			margin: 20px 0;
+  			font-size: 1.1em;
+			text-align: center;
+		}
+
+    #randomBreedDisplay {
+  			margin: 50px 0;
+  			font-size: 1.1em;
+			text-align: center;
+		}
+
+#imageContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  justify-items: center;
+  margin: 20px auto;
+  max-width: 1000px;
+  padding: 10px;
+}
+
+.dog-image {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s;
+}
+
+.dog-image:hover {
+  transform: scale(1.05);
+}
+
+		

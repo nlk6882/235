@@ -1,0 +1,138 @@
+html{
+    background-color: bisque;
+}
+
+a{
+    color: rgb(54, 62, 100);
+    text-decoration: none;
+}
+
+a:hover{
+    text-decoration: underline;
+    color: rgb(218, 0, 4)
+}
+
+nav{
+    margin: auto 10%;
+    text-align: center;
+}
+
+header{
+    text-align: center;
+    color: rgb(218, 0, 4)
+
+}
+h2  {
+    color: rgb(218, 0, 4);
+}
+h3{
+    color: rgb(218, 0, 4);
+}
+h4{
+    color: rgb(54, 62, 100);
+}
+.grid-item1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.grid-item2{
+    text-align: center;
+    margin: auto 0%;
+}
+
+.grid-item7{
+    text-align: center;
+    background-color: bisque;
+    border: 3px solid black;
+    margin-top: 5%;
+    margin-bottom: 5%;
+}
+
+.grid-item5{
+    text-align: center;
+    margin-top: 5%;
+    margin-bottom: 5%;
+}
+
+.grid-item6{
+    text-align: center;
+    margin-top: 5%;
+    margin-bottom: 5%;
+}
+
+.grid-item4{
+    margin: auto auto;
+}
+
+/*****************
+Grid Formatting  
+*****************/
+
+#wrapper{
+    display: grid;
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: white;
+    border: 1px solid black;
+
+    grid-template-rows: auto;
+    grid-template-areas: 
+        "header header header"
+        "laystats laystats laystats"
+        "layout layout layout"
+        ". . blank"
+        "sidebar sidebar sidebar"
+        "body body body"
+        "image image image";
+        
+        /*try
+        "layout layout layout"
+        ". . blank"*/
+
+}
+
+
+@media only screen and (min-width:780px){
+    #wrapper{
+        grid-template-rows: auto;
+
+        grid-template-areas: 
+            "layout layout layout"
+            "header laystats blank"
+            "image body sidebar";
+    }
+
+}
+
+.grid-item1{
+    grid-area:layout;
+}
+.grid-item2{
+    grid-area:laystats;
+}
+.grid-item3{
+    grid-area:blank;
+}
+.grid-item4{
+    grid-area:header;
+}
+.grid-item5{
+    grid-area:sidebar;
+}
+.grid-item6{
+    grid-area:image;
+}
+.grid-item7{
+    grid-area:body;
+}
+
+/* .grid-item1,.grid-item2,.grid-item3,.grid-item4,.grid-item5,.grid-item6,.grid-item7
+{
+    background-color: white;
+    border: 1px solid black;
+} */
+
+/* this is a test */

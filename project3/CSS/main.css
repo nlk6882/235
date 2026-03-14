@@ -1,0 +1,113 @@
+* {
+    box-sizing: border-box;
+}
+
+.comic-relief-regular {
+  font-family: "Comic Relief", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.comic-relief-bold {
+  font-family: "Comic Relief", system-ui;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.audiowide-regular {
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+html, body {
+    height: 100%;
+    margin: 0; 
+    font-family: 'Audiowide', sans-serif;
+
+    background-color: black;
+    background-image: url("../media/background.png");
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: auto;
+}
+
+h1 {
+    font-family: 'Audiowide', cursive;
+    text-align: center;
+    margin: 18px 0 0 0;
+    color: cyan;
+    background-color: black;
+    padding: 1%;
+    letter-spacing: 10px;
+    font-size: 48px;
+}
+
+p{
+    color: darkcyan;
+    background-color: white;
+    padding: 1%;
+    text-align: center;
+}
+
+#wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 18px;
+    padding-top: 20px;
+    width: 100%;
+}
+
+#gridContainer {
+    position: relative;
+    display: block;
+    width: 770px;
+    height: 440px;
+    background: white;
+    border: 2px solid #222;
+}
+
+#controls {
+    margin-top: 6px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+#colorChooser {
+    margin-top: 0;
+}
+
+#pauseBtn,
+#randomBtn,
+#resetBtn {
+    margin-top: 0;
+    font-family: 'Audiowide', monospace;
+    font-size: 24px;
+    padding: 8px 10px;
+    cursor: pointer;
+}
+
+span.cell {
+    height: 8px;
+    width: 8px;
+    border: 1px solid lightskyblue;
+    background-color: #ccc;
+    padding: 0;
+    margin: 0;
+    position: absolute;
+    box-sizing: border-box;
+}
+
+span.cellSelected {
+    height: 10px;
+    width: 10px;
+    background-color: light;
+    padding: 0;
+    margin: 0;
+    position: absolute;
+    box-sizing: border-box;
+}

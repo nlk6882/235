@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Pixel Life</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Comic+Relief:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="../CSS/main.css">
+    <script src="../JavaScript/main.js" defer></script>
+    <script src="../JavaScript/lifeworld.js"></script>
+</head>
+
+<body>
+
+    <h1>C  E  L  L  _   L  I  F  E</h1>
+
+    <div id="wrapper">
+        <div id="gridContainer"></div>
+
+        <div id="controls">
+            <select id="colorChooser">
+                <option value="red" selected>Red</option>
+                <option value="green">Green</option>
+            </select>
+
+            <button id="pauseBtn">Pause</button>
+            <button id="randomBtn">Randomize</button>
+            <button id="resetBtn">Reset</button>
+        </div>
+        <p>This is a game of life simulation: This simulation is a two-species version of Conway's 
+        Game of Life where each cell may be dead (white), green, or red. A cell survives into the next generation 
+        if it has 2 or 3 total living neighbors, but its species may change depending on which color 
+        surrounds it with a majority. When a dead cell is born (exactly 3 neighbors), its new 
+        species is chosen by majority color, with red winning ties (the dominant life form). A live 
+        cell with fewer than two neighbors dies (loneliness); with two or three neighbors, it lives 
+        according to the rules above; with more than three, it dies (overpopulation); a dead cell with 
+        exactly three live neighbors becomes alive (birth), again according to its majority color</p>
+    </div>
+
+</body>
+
+</html>
+

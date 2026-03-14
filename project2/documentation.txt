@@ -1,0 +1,11 @@
+Proposal:
+I plan to use the dog api to create a website for people looking to know more about the various dog breeds and sub-breeds. 
+Some of the featured I'm planning on including are a show random dog breed button, a way to search for a breed or sub-breed, 
+and then ways of displaying the images and content back to the user. 
+
+Documentation:
+The website was made based off of the gif finder template, mainly to use as a referance, but just about everything about is has
+been changed. The website was made referanceing past projects as well as using the dog API's documentation, and a few bits of code found
+on stack overflow to use as a referance of how to access the data in the api, as the documenation was vauge from time to time. There was
+only one small section where I used AI, which was to get the async functions to work as intended after I could not figure out how to get
+the code to execute as I intended.
